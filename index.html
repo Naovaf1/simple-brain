@@ -965,6 +965,44 @@ footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:v
   </div>
 </div></section>
 
+<!-- 2.1 NEW: จดโน้ตด้วยเสียงบนมือถือ (Phone Mockup) -->
+<section id="voice"><div class="wrap">
+  <h2>จดโน้ตและระบายไอเดียบนมือถือด้วยเสียง <span class="nowrap">ไม่ต้องจิ้มพิมพ์เอง</span></h2>
+  <p class="sub">เวิร์กโฟลว์จดที่ไวที่สุดที่ผมใช้จริงบนมือถือทุกวัน</p>
+  <div class="voice-grid">
+    <ol class="voice-steps">
+      <li><b>1</b><span><strong>วาร์ปลงล่างสุดทีเดียว</strong>เปิดโน้ตรายวันใน Obsidian บนมือถือ แล้วแตะปุ่มทางลัด “วาร์ปลงล่างสุด” ที่หัวโน้ต ไม่ต้องไถจอยาวๆ</span></li>
+      <li><b>2</b><span><strong>กดไมค์ แล้วพูดได้เลย</strong>แตะกล่องข้อความจนเคอร์เซอร์ขึ้น แล้วกดปุ่มไมค์สีฟ้าของแอป Dictate ที่ลอยขึ้นมา พูดระบายไอเดียหรือจดงานเป็นภาษาไทย ข้อความไหลลงโน้ตทันที แถมสลับไปอ่านหน้าเว็บหรือดูโค้ดระหว่างพูดได้ ไม่ต้องค้างอยู่หน้าเดิมเหมือนไมค์คีย์บอร์ดทั่วไป</span></li>
+      <li><b>3</b><span><strong>เห็นของดีข้างนอก กดแชร์เลย</strong>ลิงก์หรือรูปน่าสนใจ กดแชร์เข้าโน้ตวันนี้ได้ทันที พร้อมดึงงานเข้า Google Tasks และสรุปให้ตอนเช้าอัตโนมัติ</span></li>
+    </ol>
+  </div>
+  <!-- ภาพจริงจากมือถือผู้สร้าง (ลูกศรแดงชี้จุดกด) · สลับรูปได้ที่ assets/dictate/ -->
+  <div class="agent-proof dictate-proof">
+    <figure class="proof-shot"><img src="assets/dictate/dictate_1_blue.webp" alt="ปุ่มไมค์สีฟ้าลอยขึ้นมาเมื่อแตะกล่องข้อความจนเคอร์เซอร์ขึ้น มีลูกศรแดงชี้" width="600" height="1169" loading="lazy"><figcaption><b>1</b> แตะกล่องข้อความให้เคอร์เซอร์ขึ้น ปุ่มไมค์สีฟ้าจะลอยขึ้นมา</figcaption></figure>
+    <figure class="proof-shot"><img src="assets/dictate/dictate_2_red.webp" alt="แถบสีแดงกำลังอัดเสียงพูดพร้อมข้อความที่ถอดออกมา มีกรอบสี่เหลี่ยมมุมมนสีแดงและลูกศรชี้" width="600" height="1169" loading="lazy"><figcaption><b>2</b> กดแล้วพูดได้เลย แถบแดงคืออัดเสียงอยู่ — สลับไปดูเว็บหรือโค้ดได้ ไม่หยุดอัด</figcaption></figure>
+    <figure class="proof-shot"><img src="assets/dictate/dictate_3_gboard.webp" alt="ไมค์ของคีย์บอร์ด Gboard มุมขวาบนของแป้นพิมพ์ มีลูกศรแดงชี้" width="600" height="1169" loading="lazy"><figcaption><b>เทียบ</b> ไมค์ Gboard (มุมขวาบนของคีย์บอร์ด) ต้องค้างอยู่ในกล่องข้อความตลอดที่พูด</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- 2.2 NEW: ระบบซิงก์ข้อมูล แยก 2 การ์ด (หลัก vs ทางเลือก) -->
+<section class="alt" id="sync-system"><div class="wrap">
+  <h2>ระบบซิงก์ข้อมูล</h2>
+  <p class="sub">มี 2 ส่วน คนละหน้าที่ — อ่านให้ชัดก่อนเลือก</p>
+  <div class="sync-pair">
+    <div class="sync-card main">
+      <span class="sync-tag">ระบบหลักสำหรับทุกคน · ฟรีไม่มีรายเดือน</span>
+      <h3>คลังโน้ตหลักซิงก์ตรงผ่าน Syncthing</h3>
+      <p>ซิงก์ไฟล์ .md รูปภาพ PDF และไฟล์เสียงตรงระหว่างมือถือกับคอมพิวเตอร์ของคุณเอง ข้อมูลส่วนตัวอยู่ในเครื่องเรา 100% ไม่เสียค่าเช่าคลาวด์รายเดือน (แค่เปิดคอมไว้ช่วงซิงก์)</p>
+    </div>
+    <div class="sync-card opt">
+      <span class="sync-tag alt">ทางเลือกต่อยอด · สั่งงานระยะไกล</span>
+      <h3>สะพานสั่งงาน AI ผ่าน Google Drive (AI-Bridge)</h3>
+      <p>ใช้โฟลเดอร์เล็กๆ บน Google Drive เป็นแค่ “ตู้ไปรษณีย์รับ-ส่งใบงานสั้นๆ” เวลาอยู่นอกบ้านแล้วอยากสั่ง AI ที่คอมที่บ้านให้ทำงาน</p>
+      <div class="sync-note">📌 คลังโน้ตจริงยังอยู่ในเครื่องเหมือนเดิม ไม่ต้องย้ายคลังโน้ตขึ้นคลาวด์ และไม่เก็บไฟล์ซ้ำซ้อน</div>
+    </div>
+  </div>
+</div></section>
+
 <!-- 3. ไม่มีรายเดือน: Desktop Table + Mobile 3-Card Stack -->
 <section><div class="wrap">
   <h2>ไม่ต้องจ่ายรายเดือน</h2>
@@ -1079,6 +1117,29 @@ footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:v
     <li><span class="check">✓</span><span><b>ใช้เองทุกวัน</b> — ได้โฟลเดอร์ระบบ กฎ Agent และความจำถาวรชุดเดียวกัน หยิบเฉพาะบล็อกที่อยากใช้</span></li>
     <li><span class="check">✓</span><span><b>จ่ายครั้งเดียว ได้ workflow ใหม่ที่เพิ่มตามมา</b> ไม่ต้องจ่ายซ้ำ</span></li>
   </ul>
+
+  <!-- NEW: จุดเด่นเวิร์กโฟลว์ AI + โค้ด ที่ตรงกับระบบปัจจุบัน -->
+  <div class="wf-highlights">
+    <div class="wf-hl">
+      <div class="wf-hl-ico">📄</div>
+      <h3>ไฟล์ .md ธรรมดา คนอ่านสวย AI อ่านรู้เรื่อง</h3>
+      <p>คนเห็นเป็นหน้าสวยๆ พร้อมรูป PDF เสียง วิดีโอ แต่ AI อ่านเข้าใจได้ในบรรทัดเดียว และค้นคลังข้อมูลแสนบรรทัดได้ในเสี้ยววินาที โดยไม่ต้องตั้งฐานข้อมูลซับซ้อน</p>
+    </div>
+    <div class="wf-hl">
+      <div class="wf-hl-ico">🧑‍🔧</div>
+      <h3>แยกบทบาท “ตัวทำ” กับ “ตัวตรวจ”</h3>
+      <p>AI บนสมุดงานเล่มเดียวกัน: <b>ตัวทำ</b>รันงานย่อยพร้อมแนบผลเทสต์และรูปหลักฐานจริง · <b>ตัวตรวจ</b>เช็กหลักฐานก่อนปิดงานทุกครั้ง</p>
+    </div>
+    <div class="wf-hl">
+      <div class="wf-hl-ico">🛡️</div>
+      <h3>เซฟตี้คุมงบและย้อนกลับได้</h3>
+      <ul>
+        <li>เทสต์ไม่ผ่านเกิน 3 ครั้งหยุดรายงานทันที ไม่วนแก้กินโควตาฟรี</li>
+        <li>มีสำรองไฟล์และ Git snapshot ย้อนกลับได้ตลอด</li>
+        <li>ทุกแชทใหม่อ่านแผนที่ระบบจาก Memory.md ก่อนเสมอ ไม่ต้องเล่าโปรเจกต์ซ้ำ</li>
+      </ul>
+    </div>
+  </div>
 
   <!-- Showcase: Workflow ที่ผู้สร้างใช้จริงทุกวัน -->
   <div class="pro-workflow">
@@ -1444,6 +1505,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:v
       <div class="plan-name">Simple Brain</div>
       <div class="price">79 บาท</div>
       <p class="plan-once">จ่ายครั้งเดียว ไม่มีรายเดือน</p>
+      <p class="plan-for">ชุดโครงสร้างเริ่มต้นพร้อมใช้ สำหรับคนที่ไม่อยากเสียเวลาตั้งค่าพื้นฐานเองตั้งแต่ศูนย์</p>
       <ul>
         <li><span class="check">✓</span><span>ตัวติดตั้งซิงค์มือถือ ↔ คอม Windows</span></li>
         <li><span class="check">✓</span><span>โครงสร้าง Obsidian (template) พร้อมใช้</span></li>
@@ -1453,15 +1515,24 @@ footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:v
       <p class="scope-note">ใช้กับ Windows 10/11 (64-bit) + Android · ยังไม่รองรับ iPhone/Mac</p>
     </div>
     <div class="plan pro">
-      <div class="plan-badge">คุ้มที่สุด</div>
+      <div class="plan-badge">แนะนำ · คุ้มที่สุด</div>
       <div class="plan-name">Simple Brain Pro</div>
       <div class="price">99 บาท</div>
       <p class="plan-once">จ่ายครั้งเดียว ไม่มีรายเดือน</p>
+      <p class="plan-hero"><b>จ่ายครั้งเดียวจบ 99 บาท ไม่มีรายเดือน — รับอัปเดตเวิร์กโฟลว์และเครื่องมือใหม่ที่ผมทำใช้เองในอนาคตฟรีตลอด</b></p>
       <ul>
         <li><span class="check">✓</span><span><b>ทุกอย่างในแพ็ก 79</b> (ตัวติดตั้ง + template + คู่มือไทย)</span></li>
         <li><span class="check">✓</span><span>workflow Pro ครบ <a href="#pro-blocks">6 บล็อกพร้อมใช้</a> + ความจำถาวรและกฎสั่งงานสั้น (Autonomous Memory & Rules)</span></li>
         <li><span class="check">✓</span><span>ได้ workflow ใหม่ที่เพิ่มในอนาคตฟรี</span></li>
       </ul>
+      <div class="plan-updates">
+        <div class="plan-updates-title">🎁 ตัวอย่างอัปเดตล่าสุดที่เพิ่มให้ลูกค้า Pro ฟรีแล้ว</div>
+        <ul>
+          <li>ปุ่มทางลัดแตะวาร์ปเลื่อนลงล่างสุดของโน้ตรายวันบนมือถือ</li>
+          <li>ชุดเวิร์กโฟลว์สั่งงาน AI ยุคใหม่ (ตัวทำ + ตัวตรวจ)</li>
+        </ul>
+        <p>ระบบโตขึ้นเรื่อยๆ โดยไม่ต้องจ่ายเพิ่ม</p>
+      </div>
       <a href="pay.html?pack=pro" class="btn" id="btnBuyPro"><span class="nowrap">ซื้อ Simple Brain Pro 99 บาท</span></a>
       <p class="scope-note">ใช้กับ Windows 10/11 (64-bit) + Android · ยังไม่รองรับ iPhone/Mac</p>
     </div>
@@ -1503,12 +1574,49 @@ footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:v
 </style>
 
 <style>
+/* ===== NEW: voice mockup / sync pair / workflow highlights / plan upgrades ===== */
+.voice-grid{display:grid;grid-template-columns:1fr;gap:var(--s3);max-width:760px;margin:0 auto}
+.voice-steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.voice-steps li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);line-height:1.6;font-size:15px}
+.voice-steps li>b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--primary);color:var(--primary-ink,#fff);display:flex;align-items:center;justify-content:center;font-size:15px}
+.voice-steps strong{display:block;font-size:16px;margin-bottom:2px}
+.sync-pair{display:grid;grid-template-columns:1fr;gap:18px;max-width:900px;margin:0 auto}
+.sync-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 20px;box-shadow:var(--shadow);min-width:0}
+.sync-card.main{border:2px solid var(--primary)}
+.sync-card h3{font-size:19px;margin:10px 0 8px;line-height:1.4}
+.sync-card p{font-size:15px;line-height:1.7;color:var(--muted);margin:0}
+.sync-tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--primary);background:var(--primary-soft);border-radius:999px;padding:4px 12px;line-height:1.4}
+.sync-tag.alt{color:var(--warn);background:transparent;border:1px solid var(--warn)}
+.sync-note{margin-top:14px;padding:10px 12px;border-radius:var(--r-sm);background:var(--primary-soft);color:var(--text);font-size:14px;font-weight:600;line-height:1.6}
+@media (min-width:761px){.sync-pair{grid-template-columns:1fr 1fr}}
+.wf-highlights{display:grid;grid-template-columns:1fr;gap:14px;max-width:920px;margin:0 auto var(--s4)}
+.wf-hl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);min-width:0}
+.wf-hl-ico{font-size:26px}
+.wf-hl h3{font-size:17px;margin:6px 0;line-height:1.4}
+.wf-hl p,.wf-hl li{font-size:14.5px;line-height:1.65;color:var(--muted);margin:0}
+.wf-hl ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.wf-hl b{color:var(--text)}
+@media (min-width:861px){.wf-highlights{grid-template-columns:repeat(3,1fr)}}
+.plan-for{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 14px}
+.plan-hero{font-size:15px;line-height:1.6;color:var(--text);margin:0 0 14px;padding:10px 12px;border-radius:var(--r-sm);background:var(--primary-soft)}
+.plan.pro{box-shadow:0 0 0 4px var(--primary-soft),var(--shadow-lg)}
+.plan-updates{text-align:left;margin:0 0 18px;padding:12px 14px;border:1.5px dashed var(--primary);border-radius:var(--r-sm)}
+.plan-updates-title{font-size:13.5px;font-weight:700;color:var(--primary);margin-bottom:6px}
+.plan-updates ul{margin:0 0 6px;padding-left:18px;display:grid;gap:4px;font-size:14px;line-height:1.55;list-style:disc}
+.plan-updates p{margin:0;font-size:13px;color:var(--muted)}
+</style>
+<style>
 /* desktop-only proof figures: hidden by default so the phone layout stays identical */
 .sync-first-open,.guide-pc{display:none!important}
 /* agent proof: swipe row on phone (desktop grid is set in the min-width block) */
 .agent-proof{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:var(--s3);padding-bottom:6px;-webkit-overflow-scrolling:touch}
 .agent-proof .proof-shot{flex:0 0 62%;scroll-snap-align:start;margin:0}
 .agent-proof .proof-shot img{width:100%;height:auto;display:block}
+/* dictate screenshots: portrait swipe row on phone (same as agent-proof), 3 columns on desktop */
+.dictate-proof{max-width:760px;margin:var(--s3) auto 0}
+.dictate-proof .proof-shot figcaption{text-align:left;font-size:13px;line-height:1.55;padding:8px 10px}
+.dictate-proof .proof-shot figcaption b{color:var(--primary);margin-right:4px}
+@media (min-width:761px){.dictate-proof{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;overflow:visible;align-items:start}}
 </style>
 
 <style>
